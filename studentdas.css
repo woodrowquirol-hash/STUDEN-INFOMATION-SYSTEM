@@ -1,0 +1,302 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d2e2f7, #7096bd);
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    display: grid;
+    gap: 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #002147;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #FFD100;
+}
+
+/* =========================
+   TOP ACTION BAR
+========================= */
+.header-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.action-btn {
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* =========================
+   FORM GRID
+========================= */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #002147;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 13px;
+    border: 1px solid #d6d6d6;
+    border-radius: 7px;
+    background: #fafafa;
+}
+
+/* =========================
+   NAME ROW
+========================= */
+.name-row {
+    display: flex;
+    gap: 10px;
+}
+
+.name-row input {
+    flex: 1;
+}
+
+.name-row input[name="middle_initial"] {
+    flex: 0.5;
+    text-align: center;
+}
+
+/* =========================
+   BUTTONS (FIXED SIZE)
+========================= */
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 7px;
+    background: #002147;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+    width: auto;
+    display: inline-block;
+}
+
+button:hover {
+    background: #FFD100;
+    color: #002147;
+}
+
+.form-grid button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.update-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* =========================
+   COR SECTION DISPLAY
+========================= */
+.cor-section {
+    margin-top: 20px;
+}
+
+.cor-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px;
+    background: #fafafa;
+    border: 1px solid #e3e3e3;
+    border-radius: 10px;
+}
+
+.cor-left, .cor-right {
+    flex: 1;
+}
+
+.cor-right {
+    text-align: center;
+}
+
+.cor-file {
+    font-weight: 600;
+    color: #002147;
+}
+
+/* COR BUTTONS */
+.cor-buttons {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cor-buttons button,
+.cor-buttons a {
+    width: auto;
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.cor-status {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.status-approved {
+    background: #28a745;
+    color: #fff;
+}
+
+.status-rejected {
+    background: #dc3545;
+    color: #fff;
+}
+
+.status-pending {
+    background: #ffc107;
+    color: #002147;
+}
+
+/* =========================
+   COR UPLOAD (FINAL CLEAN FIX)
+========================= */
+.cor-upload {
+    margin-top: 15px;
+}
+
+.cor-upload-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    background: #fafafa;
+    border: 1px solid #e3e3e3;
+    border-radius: 10px;
+}
+
+/* hide file input */
+.cor-upload-box input[type="file"] {
+    display: none;
+}
+
+/* choose file */
+.file-btn {
+    background: #002147;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.file-btn:hover {
+    background: #FFD100;
+    color: #002147;
+}
+
+/* filename */
+#file-name {
+    font-size: 13px;
+    color: #444;
+    flex: 1;
+}
+
+/* upload button */
+.upload-btn {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.upload-btn:hover {
+    background: #1e7e34;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cor-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cor-upload-box {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    #file-name {
+        text-align: center;
+    }
+
+    .upload-btn {
+        width: 100%;
+    }
+}

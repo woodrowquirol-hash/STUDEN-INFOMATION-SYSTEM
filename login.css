@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #bad2f0, #1266b9);
+    
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 100%;
+    max-width: 340px;   /* ✅ prevents breaking */
+    margin: 80px auto;
+    padding: 25px 20px;
+
+    background: #ffffff;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+/* TITLE */
+.container h2 {
+    margin-bottom: 20px;
+    color: #002147;
+}
+
+/* INPUT FIELDS */
+.container input {
+    width: 100%;
+    display: block;     /* ✅ prevents inline issues */
+
+    padding: 10px;
+    margin-bottom: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+/* FOCUS */
+.container input:focus {
+    border-color: #FFD100;
+    outline: none;
+}
+
+/* PASSWORD WRAPPER */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* PASSWORD INPUT FIX */
+.password-wrapper input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+/* EYE ICON */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+
+    color: #002147;
+}
+
+/* BUTTON */
+.container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #002147;
+    color: #FFD100;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+.container button:hover {
+    background: #004080;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: -6px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.register-text {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.register-text a {
+    color: #002147;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+.admin-info {
+    margin-top: 10px;
+    font-size: 11px;
+    color: #666;
+}

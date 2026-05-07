@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #002147, #004080);
+    color: #fff;
+}
+
+/* MAIN CONTAINER */
+.container {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.logo {
+    width: 130px;
+    height: 130px;
+
+    object-fit: cover;
+
+    /* circle */
+    border-radius: 50%;
+
+    /* clean look */
+   background: linear-gradient(135deg, #002147, #004080);
+    
+
+    /* simple subtle border */
+    
+
+    /* spacing */
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+/* TITLE */
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* SUBTITLE */
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #FFD100;
+}
+
+/* DESCRIPTION */
+p {
+    font-size: 14px;
+    margin-bottom: 30px;
+    color: #e0e0e0;
+}
+
+/* BUTTON GROUP */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* BUTTON STYLE */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #FFD100;
+    color: #002147;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.btn:hover {
+    background: #e6c100;
+    transform: translateY(-2px);
+}

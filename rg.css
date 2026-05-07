@@ -1,0 +1,204 @@
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #bad2f0, #1266b9);
+    margin: 0;
+    padding: 20px;
+}
+
+/* ============================= */
+/* CONTAINER (SAME AS STUDENT INFO) */
+/* ============================= */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+
+    background: #fff;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #002147;
+    margin-bottom: 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #FFD100;
+    letter-spacing: 0.4px;
+}
+
+/* ============================= */
+/* FORM GRID (MATCH INFO PAGE) */
+/* ============================= */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 26px;
+    row-gap: 18px;
+}
+
+/* LEFT / RIGHT */
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* FULL WIDTH */
+.full {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ============================= */
+/* NAME ROW (IMPORTANT FIX) */
+/* ============================= */
+.name-row {
+    display: flex;
+    gap: 10px;
+}
+
+.name-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ============================= */
+/* LABELS */
+/* ============================= */
+label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #002147;
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+
+    font-size: 13px;
+
+    border: 1px solid #d6d6d6;
+    border-radius: 7px;
+
+    background: #fafafa;
+    transition: 0.2s ease;
+}
+
+/* FOCUS */
+input:focus, select:focus {
+    outline: none;
+    border-color: #002147;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(0,33,71,0.18);
+}
+
+/* ============================= */
+/* PLACEHOLDER */
+/* ============================= */
+input::placeholder {
+    color: #333;
+    opacity: 1;
+    font-size: 12px;
+}
+
+/* PASSWORD WRAPPER (STABLE) */
+.password-wrapper {
+    position: relative;
+    width: 50%;
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT FIX */
+.password-wrapper input {
+    width: 100%;
+    padding: 10px 40px 10px 12px; /* space for icon */
+    font-size: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* TOGGLE ICON ALWAYS STAYS INSIDE INPUT */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 12px; /* FIXED, NOT CENTER SHIFTING */
+    cursor: pointer;
+    color: #002147;
+}
+
+/* ERROR TEXT DOES NOT AFFECT ICON */
+.error {
+    font-size: 11px;
+    color: #d10000;
+    margin-top: 3px;
+    min-height: 14px; /* IMPORTANT: prevents layout jump */
+}
+
+.full {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ============================= */
+/* BUTTON (MATCH INFO PAGE STYLE) */
+/* ============================= */
+button {
+    width: 42%;
+    margin: 20px auto 0;
+
+    padding: 11px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #002147;
+    color: #fff;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background: #FFD100;
+    color: #002147;
+    transform: translateY(-1px);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 900px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+}

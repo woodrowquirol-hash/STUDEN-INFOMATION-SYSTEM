@@ -1,0 +1,138 @@
+/* =========================
+   CHANGE PASSWORD PAGE ONLY
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d2e2f7, #7096bd);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTAINER */
+.change-password-container {
+    width: 380px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* TOP BAR (BACK BUTTON AREA) */
+.top-bar {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #002147;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.back-btn:hover {
+    background: #FFD100;
+    color: #002147;
+}
+
+/* TITLE */
+.change-password-container h2 {
+    margin-bottom: 20px;
+    color: #002147;
+    border-bottom: 2px solid #FFD100;
+    padding-bottom: 8px;
+}
+
+/* FORM */
+.change-password-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* INPUTS */
+.change-password-container input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+/* BUTTON */
+.change-password-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #002147;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.change-password-container button:hover {
+    background: #FFD100;
+    color: #002147;
+}
+
+/* WRAPPER */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* INPUT */
+.password-wrapper input {
+    width: 100%;
+    padding: 11px 40px 11px 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+/* ICON */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 15px;
+    color: #002147;
+    transition: 0.2s;
+}
+
+.toggle-password:hover {
+    color: #FFD100;
+}
+
+/* MESSAGES */
+.error {
+    color: red;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    font-size: 13px;
+}

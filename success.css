@@ -1,0 +1,85 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #dbe9f4, #c5d9e7);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #002147;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 420px;
+    width: 90%;
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #4CAF50;
+}
+
+/* ===== TITLE ===== */
+h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #2e7d32;
+}
+
+/* ===== SUCCESS TEXT ===== */
+.success {
+    color: #4CAF50;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* ===== BUTTONS ===== */
+a {
+    text-decoration: none;
+    display: block;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Login Button */
+a:nth-of-type(1) button {
+    background-color: #4CAF50;
+    color: white;
+}
+
+a:nth-of-type(1) button:hover {
+    background-color: #3e8e41;
+}
+
+/* Register Button */
+a:nth-of-type(2) button {
+    background-color: #002147;
+    color: white;
+}
+
+a:nth-of-type(2) button:hover {
+    background-color: #00152f;
+}
+
+/* ===== ICON STYLE (optional emoji spacing) ===== */
+h2 {
+    line-height: 1.4;
+}
